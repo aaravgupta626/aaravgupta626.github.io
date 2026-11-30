@@ -17,7 +17,7 @@ const PROJECTS = [
   { name: "Arihant Apartments", area: "Ghatkopar", year: 1979, size: "15,000 sq ft", status: "completed", note: "Delivered alongside Vora Apartments in the same locality." },
   { name: "Pleasant Park", area: "Mumbai", year: 1995, size: "150,000 sq ft", status: "completed", note: "A green-courtyard residential enclave.", photo: "pleasant-park.jpg" },
   { name: "Prerna Apartments", area: "Panvel", year: 2000, size: "15,000 sq ft", status: "completed", note: "Compact, efficient family housing." },
-  { name: "Abhinav Apartments I", area: "New Panvel", year: 2002, size: "15,000 sq ft", status: "completed", note: "First of two Abhinav blocks on the same panel of land." },
+  { name: "Abhinav Apartments I", area: "New Panvel", year: 2002, size: "15,000 sq ft", status: "completed", note: "First of two Abhinav blocks on the same panel of land.", photo:"Abhinav-apartments-1.png" },
   { name: "Abhinav Apartments II", area: "New Panvel", year: 2002, size: "15,000 sq ft", status: "completed", note: "Sister building to Abhinav I, completed the same year." },
   { name: "Utsav Apartments", area: "Panvel", year: 2002, size: "15,000 sq ft", status: "completed", note: "Festive-themed residential development." },
   { name: "Lonavala Commercial Building", area: "Lonavala", year: 2010, size: "40,000 sq ft", status: "completed", note: "Our first hill-station project in the Sahyadris." },
